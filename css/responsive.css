@@ -1,0 +1,19 @@
+@media (max-width: 960px) {
+  .nav-links { display: none; }
+  .hero-grid, .about-grid, .footer-grid { grid-template-columns: 1fr; }
+  .grid-3, .grid-4, .logo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .navbar { position: relative; }
+  .nav-cta .icon-btn { display: none; }
+  .hero { min-height: auto; padding-top: 2rem; }
+  .hero-visual { min-height: 380px; }
+  .stats-grid, .grid-2, .grid-3, .grid-4, .logo-row { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; }
+  .mobile-nav { display: flex; }
+}
+
+@media (min-width: 721px) {
+  .mobile-nav { display: none; }
+}

@@ -1,0 +1,25 @@
+.fade-up, .fade-left, .fade-right, .scale-in { opacity: 0; transform: translateY(18px); transition: all 700ms cubic-bezier(.2,.8,.2,1); }
+.fade-left { transform: translateX(-20px); }
+.fade-right { transform: translateX(20px); }
+.scale-in { transform: scale(0.97); }
+.is-visible { opacity: 1; transform: none; scale: 1; }
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.hero-visual .orbital-card { animation: floaty 6s ease-in-out infinite; }
+
+.button-ripple { position: relative; overflow: hidden; }
+.button-ripple::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(255,255,255,0.22);
+  transform: scale(0);
+  opacity: 0;
+}
+.button-ripple:active::after { animation: ripple 550ms ease-out; }
+@keyframes ripple { to { transform: scale(2.6); opacity: 0; } }
